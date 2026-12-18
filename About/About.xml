@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>BigS.StorageStats</packageId>
+  <name>Storage Stats</name>
+  <author>Big S</author>
+  <description>Enhances the inspector window for all storage things (from shelves to stockpile zones).
+
+- Shows detailed list of stored items and their amounts
+  - Optionally: in alphabetical order
+  - Optionally: as a bullet list when there's many of them
+- Shows number of empty slots for stacks
+- Selecting multiple storages shows their combined inventory (use "select all linked" to quickly show the whole storage group!)
+</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+</ModMetaData>
